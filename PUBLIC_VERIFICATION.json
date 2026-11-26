@@ -1,0 +1,152 @@
+{
+  "actual_Git_clone_tested": false,
+  "allowlist_sha256": "2ec8326b852b3d0433f44017a8a860982a5df7ae0c618365dd7cfc8cfa69bde4",
+  "demo": {
+    "accounting_max_error": 1.1368683772161603e-13,
+    "annualized_performance_claims": false,
+    "covariance_shape": [
+      2,
+      2
+    ],
+    "credential_access": 0,
+    "factor_missing_values": 5,
+    "factor_records": 12,
+    "final_toy_NAV": 1014.3635982882269,
+    "initial_toy_NAV": 1000.0,
+    "input_fingerprint": "fa4857600ae6f33c52ce50ad1d97d005d04f2aaee771fbec1eecdca9ba2141b5",
+    "network_requests": 0,
+    "not_investment_performance": true,
+    "private_artifacts_read": 0,
+    "production_Risk_regressions": 0,
+    "production_engine_runs": 0,
+    "production_model_fits": 0,
+    "production_optimizer_calls": 0,
+    "return_observations": 11,
+    "scope": "representative existing factor/risk/weight/accounting/evaluation interfaces; not a trained end-to-end research pipeline",
+    "signed_weights": [
+      1.0,
+      -1.0
+    ],
+    "source_sha256": {
+      "src/alpha/library/demonstration.py": "15e9dffc9d499df0997c909ea677727a8a6ee514ebd1e34f4d743ccadf31e1d3",
+      "src/backtest/engine.py": "ec9ebf26ed74dfe06005cff90fc051a61667713bc5101924e03b09e4adf42dbe",
+      "src/evaluation/metrics.py": "53fa7d4dd62352d26e89a306c3be68de940ac86021946d662fc442c0fa579fab",
+      "src/integration/demo.py": "f1c43a1eb5dffda3dec96a95f804dda2cacb3f7f3fbc2dddcf7dbc03ab807d31",
+      "src/optimization/weights.py": "c9aae35f422d21321be4a13d8b4c325021e207655a6d0b1623c654f0b497684c",
+      "src/risk/ff3.py": "c17893e414645034bac4294fbf326fd4ca10c65bf0e749eb7db5db393a3afbd1"
+    },
+    "status": "passed",
+    "synthetic": true,
+    "synthetic_engine_runs": 1,
+    "synthetic_strategy_label": "S1 fixture identifier required by the existing engine; not production S1",
+    "toy_PnL": 14.363598288226854,
+    "toy_cumulative_return": 0.014363598288226864,
+    "toy_predicted_monthly_volatility": 0.024682990094394966
+  },
+  "direct_dependencies": {
+    "exchange-calendars": "4.13.2",
+    "joblib": "1.5.3",
+    "matplotlib": "3.10.0",
+    "numpy": "2.2.2",
+    "pandas": "2.2.3",
+    "pyarrow": "23.0.1",
+    "python-dotenv": "1.2.4",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.15.2",
+    "threadpoolctl": "3.6.0",
+    "tzdata": "2026.6",
+    "xgboost": "3.2.0"
+  },
+  "documentation_links": 17,
+  "execution_checks": {
+    "alpha_help": {
+      "exit": 0,
+      "seconds": 1.4061883999966085
+    },
+    "alpha_inspect": {
+      "exit": 2,
+      "seconds": 1.3678501001559198
+    },
+    "backtest_help": {
+      "exit": 0,
+      "seconds": 1.3992391999345273
+    },
+    "backtest_inspect": {
+      "exit": 2,
+      "seconds": 1.375440799864009
+    },
+    "data_help": {
+      "exit": 0,
+      "seconds": 0.5085181000176817
+    },
+    "demo": {
+      "exit": 0,
+      "seconds": 4.260601100046188
+    },
+    "evaluation_help": {
+      "exit": 0,
+      "seconds": 1.4001816001255065
+    },
+    "evaluation_inspect": {
+      "exit": 2,
+      "seconds": 1.4043270000256598
+    },
+    "help": {
+      "exit": 0,
+      "seconds": 0.15110409981571138
+    },
+    "inspect": {
+      "exit": 2,
+      "seconds": 1.371908799977973
+    },
+    "missing_inputs": {
+      "exit": 2,
+      "seconds": 1.3918077999260277
+    },
+    "optimization_help": {
+      "exit": 0,
+      "seconds": 1.3763651000335813
+    },
+    "optimization_inspect": {
+      "exit": 2,
+      "seconds": 1.4041838999837637
+    },
+    "report_only": {
+      "exit": 2,
+      "seconds": 1.3970508000347763
+    },
+    "risk_help": {
+      "exit": 0,
+      "seconds": 1.3842923999764025
+    },
+    "risk_inspect": {
+      "exit": 2,
+      "seconds": 1.4207403999753296
+    },
+    "tests": {
+      "exit": 0,
+      "seconds": 8.720247500110418
+    },
+    "verify_missing": {
+      "exit": 2,
+      "seconds": 1.37965440005064
+    }
+  },
+  "external_project_and_credential_file_traps": true,
+  "git_initialized": false,
+  "network_requests": 0,
+  "passed_tests": 143,
+  "platform": "Windows",
+  "private_data_or_models_distributed": false,
+  "production_workflows": 0,
+  "python": "3.12.6",
+  "real_research_outputs_distributed": false,
+  "scope": "Public synthetic subset only; does not certify archived private production results or grant a software license.",
+  "skip_note": "One Windows symlink-creation fixture skipped because account permissions do not allow it; existing reparse points are separately rejected by the publication audit.",
+  "skipped_tests": 1,
+  "source_imports_confined_to_snapshot": true,
+  "status": "passed_source_snapshot_verification",
+  "supported_tests": 144,
+  "unresolved_migrated_formulas_distributed": false,
+  "warning_note": "Joblib could not query physical core count on Windows and fell back to logical core count; the test suite passed."
+}

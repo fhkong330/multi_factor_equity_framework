@@ -1,0 +1,1 @@
+"""Offline synthetic acquisition tests."""

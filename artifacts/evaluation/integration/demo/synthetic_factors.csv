@@ -1,0 +1,13 @@
+date,ticker,factor_id,value,observed_through,available_on
+2024-01-12,AAA,demonstration.close_delta.causal.v1,,,
+2024-01-12,AAA,demonstration.close_percentile.causal.v1,0.5,2024-01-12,2024-01-12
+2024-01-12,BBB,demonstration.close_delta.causal.v1,,,
+2024-01-12,BBB,demonstration.close_percentile.causal.v1,1.0,2024-01-12,2024-01-12
+2024-01-16,AAA,demonstration.close_delta.causal.v1,2.0,2024-01-16,2024-01-16
+2024-01-16,AAA,demonstration.close_percentile.causal.v1,1.0,2024-01-16,2024-01-16
+2024-01-16,BBB,demonstration.close_delta.causal.v1,,,
+2024-01-16,BBB,demonstration.close_percentile.causal.v1,,,
+2024-01-17,AAA,demonstration.close_delta.causal.v1,2.0,2024-01-17,2024-01-17
+2024-01-17,AAA,demonstration.close_percentile.causal.v1,0.5,2024-01-17,2024-01-17
+2024-01-17,BBB,demonstration.close_delta.causal.v1,,,
+2024-01-17,BBB,demonstration.close_percentile.causal.v1,1.0,2024-01-17,2024-01-17

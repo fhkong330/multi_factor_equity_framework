@@ -1,0 +1,612 @@
+{
+  "schema_version": 1,
+  "policy": "Explicit file-level review; no private history/data/models/performance outputs or unresolved factor sources.",
+  "files": [
+    {
+      "path": "src/__init__.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/__main__.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/config.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/paths.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/contracts.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/calendar.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/pipeline.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/data/__init__.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/data/__main__.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/data/interfaces.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/data/http.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/data/storage.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/data/universe.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/data/polygon.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/data/market.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/data/reference.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/data/processing.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/data/processed.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/data/bundle.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/__init__.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/interfaces.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/inputs.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/alignment.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/preprocessing.py",
+      "category": "original source/tests/configuration",
+      "treatment": "Adapted: remove private catalog registration dependency; retain canonical factor schema and require explicit causal registry entries.",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/targets.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/factor_evaluation.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/factor_selection.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/walk_forward.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/verify_library.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/library/__init__.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/library/metadata.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/library/registry.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/library/calculator.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/library/panel.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/alpha/library/demonstration.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/risk/__init__.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/risk/interfaces.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/risk/ff3.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/optimization/__init__.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/optimization/interfaces.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/optimization/config.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/optimization/candidates.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/optimization/weights.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/optimization/weight_config.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/optimization/weight_diagnostics.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/backtest/__init__.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/backtest/interfaces.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/backtest/config.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/backtest/contracts.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/backtest/engine.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/evaluation/__init__.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/evaluation/interfaces.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/evaluation/config.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/evaluation/metrics.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/evaluation/diagnostics/__init__.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/evaluation/diagnostics/config.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/evaluation/diagnostics/analysis.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/evaluation/diagnostics/attribution.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/integration/__init__.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/integration/cli.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "src/integration/contracts.py",
+      "category": "original source/tests/configuration",
+      "treatment": "Adapted: retain date/identity/availability/order checks; omit private experiment identity and fixed historical sample/NAV constants.",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "tests/__init__.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "tests/test_acquisition.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "tests/test_reference.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "tests/test_processing.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "tests/test_bundle.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "tests/test_alpha_library.py",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "requirements.txt",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "requirements-verified-py312.txt",
+      "category": "original source/tests/configuration",
+      "treatment": "copied; line endings normalized",
+      "rights_basis": "Original integration implementation or hand-authored synthetic fixture; dependencies referenced, not vendored."
+    },
+    {
+      "path": "tests/test_backtest_engine.py",
+      "category": "original synthetic regression subset",
+      "treatment": "selected existing numerical tests; assertions unchanged",
+      "rights_basis": "Original hand-authored synthetic tests; private cache/preservation/production-specific cases omitted."
+    },
+    {
+      "path": "tests/test_risk_estimation.py",
+      "category": "original synthetic regression subset",
+      "treatment": "selected existing numerical tests; assertions unchanged",
+      "rights_basis": "Original hand-authored synthetic tests; private cache/preservation/production-specific cases omitted."
+    },
+    {
+      "path": "tests/test_portfolio_weights.py",
+      "category": "original synthetic regression subset",
+      "treatment": "selected existing numerical tests; assertions unchanged",
+      "rights_basis": "Original hand-authored synthetic tests; private cache/preservation/production-specific cases omitted."
+    },
+    {
+      "path": "tests/test_portfolio_candidates.py",
+      "category": "original synthetic regression subset",
+      "treatment": "selected existing numerical tests; assertions unchanged",
+      "rights_basis": "Original hand-authored synthetic tests; private cache/preservation/production-specific cases omitted."
+    },
+    {
+      "path": "tests/test_performance_evaluation.py",
+      "category": "original synthetic regression subset",
+      "treatment": "selected existing numerical tests; assertions unchanged",
+      "rights_basis": "Original hand-authored synthetic tests; private cache/preservation/production-specific cases omitted."
+    },
+    {
+      "path": "README.md",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "DATA_GUIDE.md",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "METHODOLOGY.md",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "PUBLIC_ARTIFACTS.md",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "PUBLIC_TEST_SCOPE.md",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "PUBLIC_VERIFICATION.json",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "PUBLICATION_INVENTORY.csv",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "publication_allowlist.json",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": ".gitignore",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": ".gitattributes",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": ".env.example",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "src/safety.py",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "src/integration/runner.py",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "src/integration/demo.py",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "src/risk/audit.py",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "src/alpha/__main__.py",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "src/risk/__main__.py",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "src/optimization/__main__.py",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "src/backtest/__main__.py",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "src/evaluation/__main__.py",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "tests/test_project_integration.py",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "tools/verify_public.py",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "artifacts/evaluation/integration/demo/synthetic_covariance.csv",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "artifacts/evaluation/integration/demo/synthetic_daily_accounting.csv",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "artifacts/evaluation/integration/demo/synthetic_factors.csv",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "artifacts/evaluation/integration/demo/synthetic_targets.csv",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    },
+    {
+      "path": "artifacts/evaluation/integration/demo/verification.json",
+      "category": "public adapter/documentation/synthetic output",
+      "treatment": "generated public-safe content",
+      "rights_basis": "Original public delivery text/adapter or existing fictional demonstration; no licensed historical observations."
+    }
+  ]
+}
